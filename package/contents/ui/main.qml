@@ -64,7 +64,7 @@ PlasmoidItem {
         try {
             r = JSON.parse(out)
         } catch (e) {
-            applyReading(false, -1, false, "Salida no válida")
+            applyReading(false, -1, false, false, "Salida no válida")
             return
         }
         const texts = {
