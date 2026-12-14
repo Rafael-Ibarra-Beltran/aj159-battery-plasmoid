@@ -26,7 +26,7 @@ Widget para el panel de KDE Plasma 6 que muestra en todo momento el porcentaje d
 
 ## Descripción
 
-> **Proyecto personal.** Hice este widget para mi propio equipo: CachyOS con KDE Plasma 6 (Wayland) y mi mouse **Ajazz AJ159**. Solo lo he probado en ese entorno y con ese periférico. Para mi headset, el Logitech G733, hice otro widget aparte: [g733-battery-plasmoid](https://github.com/Rafael-Ibarra-Beltran/g733-battery-plasmoid).
+> **Proyecto personal.** Hice este widget para mi propio equipo: CachyOS con KDE Plasma 6 (Wayland) y mi mouse **Ajazz AJ159**. Solo lo he probado en ese entorno y con ese periférico. Para mi headset, el Logitech G733, hice otro widget aparte: [g733-battery-plasmoid](https://github.com/Rafael-Ibarra-Beltran/g733-battery-plasmoid). Como también uso Hyprland, hice una versión para ese escritorio como módulo de Waybar: [aj159-battery-waybar](https://github.com/Rafael-Ibarra-Beltran/aj159-battery-waybar).
 
 Ajazz solo ofrece para Windows el programa que muestra la batería del AJ159. En Linux no hay una forma integrada de saber cuánta batería le queda al mouse.
 
@@ -181,6 +181,8 @@ Para depurar, `python3 package/contents/code/aj159-battery --raw` imprime ademá
 kpackagetool6 -t Plasma/Applet --remove aj159-battery
 sudo rm /etc/udev/rules.d/70-aj159-battery.rules
 ```
+
+Si sigues usando [aj159-battery-waybar](https://github.com/Rafael-Ibarra-Beltran/aj159-battery-waybar), ejecuta solo la primera línea: el módulo de Waybar usa la misma regla udev.
 
 ## Créditos
 
